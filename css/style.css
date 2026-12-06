@@ -1,0 +1,25 @@
+/* Page around the game: dark, canvas centred. */
+html,
+body {
+  margin: 0;
+  height: 100%;
+  background: #0E1118;
+  overflow: hidden;
+}
+
+body {
+  display: grid;
+  place-items: center;
+}
+
+/*
+  The canvas is only 640×360 pixels internally.
+  main.js scales it up by a whole number (×2, ×3 ...).
+  "pixelated" tells the browser: when you enlarge it,
+  DON'T blur – just make each pixel a bigger square.
+*/
+#game {
+  display: block;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges; /* Firefox fallback */
+}

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lenoir – Grey Box Prototype</title>
+
+  <!-- Pixel font for the HUD. If you're offline the game falls back to monospace. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Silkscreen&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- The whole game is drawn into this one canvas. -->
+  <canvas id="game" aria-label="Lenoir game screen"></canvas>
+
+  <!--
+    The scripts load in THIS order, top to bottom.
+    Each file creates one global object (CONFIG, Input, Level ...)
+    that the files below it can use. main.js comes last because
+    it uses all the others and starts the game.
+
+    We use plain <script> tags (no "modules") on purpose:
+    that way you can just double-click index.html – no local server needed.
+  -->
+  <script src="js/config.js"></script>
+  <script src="js/assets.js"></script>
+  <script src="js/input.js"></script>
+  <script src="js/level.js"></script>
+  <script src="js/background.js"></script>
+  <script src="js/camera.js"></script>
+  <script src="js/physics.js"></script>
+  <script src="js/sprites.js"></script>
+  <script src="js/player.js"></script>
+  <script src="js/enemies.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

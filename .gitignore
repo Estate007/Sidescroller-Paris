@@ -1,0 +1,17 @@
+﻿# ---------------------------------------------------------------
+# .gitignore – files Git should NOT track.
+# The game only needs index.html, css/, js/ and assets/.
+# ---------------------------------------------------------------
+
+# Concept art & screenshots – big files, not part of the game.
+# (They stay on your disk, they just don't go to GitHub.)
+Moodboard/
+Claude outputs/
+
+# Junk files Windows / macOS create by themselves
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Editor settings
+.vscode/
